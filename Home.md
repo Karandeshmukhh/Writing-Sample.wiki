@@ -11,7 +11,7 @@ This is my Text.
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-
+![Untitled design](https://github.com/Karandeshmukhh/Writing-Sample/assets/143071966/8ac22eb8-dd0f-4c7f-a5e1-ec5925fe90de)
 
 
 
