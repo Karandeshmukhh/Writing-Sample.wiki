@@ -1,3 +1,12 @@
+# TOC
+1. [one](#one)
+2. [Two](#two)
+
+# Table of Contents
+1. [My Topic Title](#Heading-1)
+2. [My topic subtitle](#this-is-a-long-title-for-a-place-to-link-to)
+
+
 # Heading 1
 
 This is my Text.
@@ -18,11 +27,18 @@ This is my Text.
 
 ## Heading 2
 
-### Heading 3
-
-
-
+### This is a long title for a place to link to!
 
 Welcome to the Writing-Sample wiki!
 
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
+
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=KjUJZr5Vn_Y"> 
+		<img src="https://img.youtube.com/vi/KjUJZr5Vn_Y/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
+
+
+
+
