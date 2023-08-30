@@ -1,6 +1,6 @@
-# Release Notes - Marketing Campaign Application 1.3.2
+# Release Notes - Marketing Campaign Application 2.1.3
 
-## 2023-02-06
+## 2023-08-30
 
 ### New features
 
