@@ -1,1 +1,1 @@
-Welcome to the Writing-Sample wiki!
+Welcome to the hello-world wiki!
