@@ -15,7 +15,6 @@ Here Comes My text. The next one is a set of steps:
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 
 *   i. a. a.
-  * karan
 
 1. 
 1. 
