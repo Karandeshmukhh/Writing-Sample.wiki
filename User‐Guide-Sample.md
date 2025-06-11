@@ -1,7 +1,7 @@
-# Introduction
+## Introduction
 This Page consists of User Guide Sample Documents.
 
-# Author
+## Author
 Karan Deshmukh, Technical Writer/Business Analyst/ having 4+ years of experience in Technical Documentation, Product Development, Product Management, Business Analysis, and Project Management.
 
 ## User Guide
